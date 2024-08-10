@@ -72,11 +72,9 @@ body {
  
 .wrapper {
     display: flex;
-    min-height: 100vh; /* Assure que la wrapper prend toute la hauteur de la vue */
 }
  
 .main {
-    min-height: 100vh;
     width: 100%;
     overflow: hidden;
     margin-top: 30px;
