@@ -17,7 +17,7 @@ import { VentesComponent } from './ventes/ventes.component';
 import { ProduitsPageComponent } from './produits/produits-page.component';
 
 export const routes: Routes = [
-  { path: '', component: HomeComponent },
+  { path: '', component: LoginComponent },
   { path: 'home', component: HomeComponent },
   { path: 'about', component: AboutComponent },
   { path: 'clients', component: ClientListComponent },
