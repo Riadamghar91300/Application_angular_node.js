@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
+import { SideBarComponent } from "../side-bar/side-bar.component";
 
 @Component({
   selector: 'app-ventes',
   standalone: true,
-  imports: [],
+  imports: [SideBarComponent],
   templateUrl: './ventes.component.html',
   styleUrl: './ventes.component.css'
 })

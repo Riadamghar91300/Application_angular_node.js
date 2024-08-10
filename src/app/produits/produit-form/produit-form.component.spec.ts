@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { ProduitsFormComponent } from './produits-form.component';
+import { ProduitFormComponent } from './produit-form.component';
 
-describe('ProduitsFormComponent', () => {
-  let component: ProduitsFormComponent;
-  let fixture: ComponentFixture<ProduitsFormComponent>;
+describe('ProduitFormComponent', () => {
+  let component: ProduitFormComponent;
+  let fixture: ComponentFixture<ProduitFormComponent>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [ProduitsFormComponent]
+      imports: [ProduitFormComponent]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(ProduitsFormComponent);
+    fixture = TestBed.createComponent(ProduitFormComponent);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

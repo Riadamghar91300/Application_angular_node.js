@@ -1,0 +1,82 @@
+<div class="wrapper">
+    <div class="sidebar" [class.expanded]="isExpanded">
+        <div class="sidebar-header">
+            <button id="toggle-btn" type="button" (click)="toggleSidebar()">
+                <i class="lni lni-menu"></i>
+            </button>
+        </div>
+        <ul class="sidebar-nav">
+            <li class="sidebar-item">
+                <a routerLink="/home" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                    <i class="lni lni-dashboard"></i>
+                    <span>Tableau de bord</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/live-scan" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                    <i class="fas fa-barcode"></i>
+                    <span>Live Scan</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/produits" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-package"></i>
+                    <span>Produits</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/clients" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-users"></i>
+                    <span>Clients</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/fournisseurs" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-delivery"></i>
+                    <span>Fournisseurs</span>
+                </a>
+            
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/ventes" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-stats-up"></i>
+                    <span>Ventes</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="/stocks" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-database"></i>
+                    <span>Stocks</span>
+                </a>
+            </li>
+        </ul>
+        <ul class="sidebar-footer">
+            <li class="sidebar-item">
+                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-user"></i>
+                    <span>Mon compte</span>
+                </a>
+            </li>
+            <li class="sidebar-item">
+                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                <i class="lni lni-cogs"></i>
+                    <span>Paramètres</span>
+                </a>
+                </li>
+                <li class="sidebar-item">
+                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                    <i class="lni lni-power-switch"></i>
+                    <span>Déconnexion</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="main-content" [class.expanded]="isExpanded">
+        <div class="header d-flex align-items-center p-2">
+            <img src="../../assets/logo_avehri_home.png" alt="Logo" class="logo me-2">
+            <input type="text" class="form-control search-bar" placeholder="Recherche">
+        </div>
+        <div class="main p-1">
+        </div>
+    </div>
+</div>
