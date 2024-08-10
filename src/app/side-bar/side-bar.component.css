@@ -87,7 +87,6 @@ body {
     width: 70px;
     min-width: 70px;
     z-index: 1000;
-    transition: width 0.35s ease-in-out;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -121,6 +120,7 @@ body {
     bottom: 0;
     left: 0;
     overflow-y: auto;
+    transition: width 0.35s ease-in-out;
 }
 
 .sidebar.expanded {

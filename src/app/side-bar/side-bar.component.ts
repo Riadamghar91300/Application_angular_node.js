@@ -19,5 +19,4 @@ export class SideBarComponent {
     this.isExpanded = !this.isExpanded;
     this.sidebarService.toggleExpand();
   }
-    
 }
