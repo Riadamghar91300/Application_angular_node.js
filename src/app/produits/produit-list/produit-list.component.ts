@@ -34,3 +34,35 @@ export class ProduitListComponent {
   }
 
 }
+
+
+
+// import { Component, OnInit } from '@angular/core';
+// import { ProduitService } from '../../../services/produit.service';
+// import { Produit } from '../../../models/produit';
+
+// @Component({
+//   selector: 'app-produit-list',
+//   // standalone: true,
+//   // imports: [],
+//   templateUrl: './produit-list.component.html',
+//   styleUrl: './produit-list.component.scss'
+// })
+// export class ProduitListComponent implements OnInit {
+
+//   listeProduit: Produit[] = [];
+
+//   constructor( public produitService: ProduitService ) { 
+//     this.produitService.produit$.subscribe(produits => {
+//       this.listeProduit = produits;
+//     });
+//    }
+
+//   ngOnInit(): void {
+//   }
+
+//   produitHasBeenSelected(hasBeenSelected: boolean) {
+//     console.log('event received from child:', hasBeenSelected);
+//   }
+
+// }

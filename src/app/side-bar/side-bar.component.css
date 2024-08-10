@@ -74,6 +74,12 @@ body {
     display: flex;
 }
  
+.main-content {
+    width: 100%;
+    margin-left: 70px; /* Espace pour le sidebar */
+    transition: margin-left 0.35s ease-in-out;
+}
+ 
 .main {
     width: 100%;
     overflow: hidden;
@@ -123,6 +129,10 @@ body {
 
 .sidebar.expanded {
     width: 250px; /* Adjust the width as needed */
+}
+
+.main-content.expanded {
+    margin-left: 250px; /* Adjust the margin to match the expanded sidebar width */
 }
  
 #toggle-btn {
@@ -239,5 +249,21 @@ body {
  
 .sidebar-dropdown {
     transition: height 0.5s ease;
+}
+ 
+.header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+ 
+.search-bar {
+    flex-grow: 1;
+    max-width: 500px;
+    max-height: 30px;
+    margin-left: 1rem;
 }
  
