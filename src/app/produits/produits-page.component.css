@@ -1,0 +1,10 @@
+.center-nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Optionnel, pour centrer verticalement */
+}
+
+.center-nav a {
+    margin: 0 10px; /* Optionnel, pour espacer les liens */
+}

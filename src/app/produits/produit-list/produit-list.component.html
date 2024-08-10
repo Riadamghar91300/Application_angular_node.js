@@ -1,0 +1,11 @@
+
+<app-home></app-home>
+
+<div class="produit-list">
+    <div class="produit" *ngFor="let produit of listeProduit">
+        <!--Inputs & Output allow communication between parent & child components.-->
+        <!--More information: https://angular.io/guide/component-interaction-->
+        <app-produit [produit]="produit"></app-produit>
+    </div>
+</div>
+  
