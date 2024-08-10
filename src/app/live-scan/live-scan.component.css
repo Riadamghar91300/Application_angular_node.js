@@ -1,0 +1,309 @@
+@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css");
+
+
+.live-scan-body {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+    height: 100vh; /* Pour que le body occupe toute la hauteur de la fenêtre */
+}
+
+p {
+    color: rgb(55, 122, 118);
+}
+
+.navbar {
+    background: -webkit-linear-gradient(
+        to left,
+        rgba(31, 155, 148, 1),    
+        rgba(31, 155, 148, 0.6)
+    );
+    background: -moz-linear-gradient(
+        to left,
+        rgba(31, 155, 148, 1),    
+        rgba(31, 155, 148, 0.6)
+    );
+    background: -ms-linear-gradient(
+        to left,
+        rgba(31, 155, 148, 1),    
+        rgba(31, 155, 148, 0.6)
+    );
+    background: -o-linear-gradient(
+        to left,
+        rgba(31, 155, 148, 1),    
+        rgba(31, 155, 148, 0.6)
+    );
+    background: linear-gradient(
+        to left,
+        rgba(31, 155, 148, 1),    
+        rgba(31, 155, 148, 0.8)
+    );
+    height: 50px;
+}
+
+.content {
+    padding: 30px;
+}
+
+.navbar-brand {
+    color: white;
+}
+
+.img-fluid {
+    height: 50px;
+    margin-left: 148px;
+}
+
+.d-flex-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.custom-margin {
+    margin: 4px;
+}
+
+#text-success {
+    color: rgb(119, 191, 27) !important;
+}
+
+#text-danger {
+    color: rgb(246, 21, 21) !important;
+}
+
+.flex-column {
+    /* background-size: cover; */
+    height: 70px;
+}
+
+.text-white {
+    color: white !important;
+}
+
+.icon-large {
+    font-size: 1.2rem;
+    margin-right: 2px;
+}
+
+.main-container {
+    width: 65%; /* Ajustez cette valeur selon vos besoins */
+    max-width: 800px; /* Une largeur maximale pour les grands écrans */
+    margin-left: 400px;
+    margin-top: 40px;
+}
+
+.right-section {
+    width: 30%;
+    margin-left: 80px;
+    padding-left: 20px; /* Ajouter de l'espace entre les deux sections */
+    margin-top: 20px;
+}
+
+.container {
+    width: 100%;
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.scan_title {
+    text-align: center; 
+    margin: 20px auto;
+    width: 100%;
+    position: relative;
+    left: 0;
+    font-weight: bold;
+    color: #0a390a;
+}
+
+.scanner {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.qr-code-container {
+    border: 4px dashed #80deea; 
+    padding: 20px;
+    border-radius: 25px;
+    border-width: 10px;
+    display: inline-block; 
+}
+
+.qr-code-container img {
+    max-width: 100%;
+    height: auto;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1px; 
+    margin-bottom: 20px;
+}
+
+.buttons .button-row {
+    display: flex;
+    align-items: center; 
+    gap: 1px; 
+    width: 100%;
+}
+
+.buttons button {
+    background-color: #e0f7fa;
+    border: 1px solid #80deea;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box; 
+}
+
+.buttons .button-row button:nth-child(2) {
+    margin-left: 210px;
+    width: 250px; 
+}
+
+.buttons .button-row button:nth-child(1) {
+    width: 200px;
+    height: 60px;
+}
+
+.carte {
+    margin-left: 210px;
+}
+
+.especes {
+    margin-left: 5px; 
+}
+
+.info-box, .products-box, .total-box {
+    background-color: #e0f7fa;
+    border: 1px solid #80deea;
+    padding: 15px;
+    border-radius: 8px;
+    width: 100%; /* Ajusté pour s'adapter à la section droite */
+    margin-bottom: 20px;
+}
+
+.info-box {
+    text-align: left;
+    height: 7vh;
+}
+
+.products-box {
+    text-align: left;
+    height: 60vh;
+}
+
+.products-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.products-box table th, .products-box table td {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+    border: none;
+}
+
+.total-box {
+    text-align: right;
+}
+
+.total-box strong {
+    font-size: 1.5em;
+}
+
+.dark-green-text {
+    color: #082f08;
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Style pour centrer le contenu dans modal-footer */
+.modal-footer-content {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Style pour le bouton Ajouter */
+.btn-dark-green {
+    background-color: #004d00; /* Couleur verte foncée */
+    color: white; /* Couleur du texte */
+    border: none; /* Retirer la bordure */
+}
+
+.btn-dark-green:hover {
+    background-color: #004d00; /* Couleur de survol */
+}
+
+/* Couleur du bouton vert foncé */
+.btn-dark-green {
+    background-color: #004d00; /* Couleur vert foncé */
+    border-color: #004d00; /* Bordure de même couleur */
+}
+
+.btn-dark-green:hover {
+    background-color: #004d00; /* Couleur du bouton au survol */
+    border-color: #004d00; /* Bordure au survol */
+}
+
+/* Centrage du bouton dans le footer de la modal */
+.modal-footer {
+    justify-content: center; /* Centre tous les éléments du footer */
+}
+
+/* Couleur personnalisée pour le bouton Annuler */
+.btn-secondary {
+    background-color: #004d00; /* Vert foncé */
+    border-color: #004d00; /* Bordure verte foncée */
+    color: #ffffff; /* Couleur du texte en blanc pour contraster avec le vert foncé */
+}
+
+.btn-secondary:hover {
+    background-color: #004d00; /* Teinte plus foncée au survol */
+    border-color: #004d00; /* Bordure plus foncée au survol */
+}
+
+/* Couleur personnalisée pour le bouton Continuer */
+.btn-danger {
+    background-color: #004d00; /* Vert foncé */
+    border-color: #004d00; /* Bordure verte foncée */
+    color: #ffffff; /* Couleur du texte en blanc pour contraster avec le vert foncé */
+}
+
+.btn-danger:hover {
+    background-color: #004d00; /* Teinte plus foncée au survol */
+    border-color: #004d00; /* Bordure plus foncée au survol */
+}
+
+/* Couleur spécifique pour le texte dans la modal Cancel Last Scan */
+.cancel-scan-text {
+    color: black; /* Couleur par défaut du texte pour enlever le vert */
+}

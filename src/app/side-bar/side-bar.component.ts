@@ -1,6 +1,7 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
 import { RouterOutlet, RouterLink, RouterLinkActive } from '@angular/router';
+import { SidebarService } from '../services/sidebar.service';
 
 @Component({
   selector: 'app-side-bar',
@@ -10,11 +11,13 @@ import { RouterOutlet, RouterLink, RouterLinkActive } from '@angular/router';
   styleUrl: './side-bar.component.css'
 })
 export class SideBarComponent {
-
+  
   isExpanded = false;
 
+  constructor(private sidebarService: SidebarService) {}
   toggleSidebar() {
     this.isExpanded = !this.isExpanded;
+    this.sidebarService.toggleExpand();
   }
     
 }

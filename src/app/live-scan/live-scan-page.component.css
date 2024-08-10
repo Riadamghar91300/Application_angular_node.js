@@ -1,0 +1,9 @@
+.content {
+    display: flex;
+}
+app-side-bar {
+    margin-left: 1em;
+}
+app-live-scan {
+    flex: 1;
+}
