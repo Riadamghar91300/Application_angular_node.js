@@ -1,0 +1,27 @@
+@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
+
+.nav-item {
+    background-color: #28c3bb;
+    border-radius: 25px 25px 0 0;
+}
+
+/* separate the items */
+.nav-item {
+    margin-right: 10px;
+}
+
+/* tracer une barre en bas de la barre d'une couleur différents */
+.items {
+    border-bottom: 5px solid #28c3bb;
+    /* margin-left: 250px; */
+}
+.nav {
+    margin-top: 20px;
+    margin-left: 250px;
+}
+
+/* change font color and make it bold */
+.nav-link {
+    color: #126763;
+    font-weight: bold;
+}
