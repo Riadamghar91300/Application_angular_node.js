@@ -3,12 +3,16 @@
 .nav-item {
     background-color: #28c3bb;
     border-radius: 25px 25px 0 0;
-}
-
-/* separate the items */
-.nav-item {
     margin-right: 10px;
 }
+
+.nav-item:active, .nav-item:hover, .nav-item:focus {
+    border-radius: 25px 25px 0 0;
+}
+.nav-link:active, .nav-link:hover, .nav-item:focus {
+    border-radius: 25px 25px 0 0;
+}
+
 
 /* tracer une barre en bas de la barre d'une couleur différents */
 .items {
@@ -25,3 +29,4 @@
     color: #126763;
     font-weight: bold;
 }
+
