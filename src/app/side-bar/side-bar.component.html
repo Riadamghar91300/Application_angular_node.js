@@ -12,71 +12,72 @@
         </div> -->
     </div>
     <div class="sidebar" [class.expanded]="isExpanded">
-        <ul class="sidebar-nav">
-            <div class="sidebar-item">
-                <a routerLink="/home" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
-                    <i class="lni lni-dashboard"></i>
-                    <span>Tableau de bord</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/live-scan" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
-                    <i class="fas fa-barcode"></i>
-                    <span>Live Scan</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/produits" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="lni lni-package"></i>
-                    <span>Produits</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/clients" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="material-icons">groups</i>
-                        
-                    <span>Clients</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/fournisseurs" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="lni lni-delivery"></i>
-                    <span>Fournisseurs</span>
-                </a>
-            
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/ventes" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="lni lni-stats-up"></i>
-                    <span>Ventes</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="/stocks" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="lni lni-database"></i>
-                    <span>Stocks</span>
-                </a>
-            </div>
-        </ul>
-        <ul class="sidebar-footer">
-            <div class="sidebar-item">
-                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                    <i class="lni lni-user"></i>
-                    <span>Mon compte</span>
-                </a>
-            </div>
-            <div class="sidebar-item">
-                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
-                <i class="lni lni-cogs"></i>
-                    <span>Paramètres</span>
-                </a>
+        <div class="sidebar" [class.expanded]="isExpanded">
+            <ul class="sidebar-nav">
+                <div class="sidebar-item">
+                    <a routerLink="/home" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                        <i class="lni lni-dashboard"></i>
+                        <span>Tableau de bord</span>
+                    </a>
                 </div>
                 <div class="sidebar-item">
-                <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
-                    <i class="lni lni-power-switch"></i>
-                    <span>Déconnexion</span>
-                </a>
-            </div>
-        </ul>
+                    <a routerLink="/live-scan" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                        <i class="fas fa-barcode"></i>
+                        <span>Live Scan</span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="/produits" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-package"></i>
+                        <span>Produits</span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="/clients" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-users"></i>
+                        <span>Clients</span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="/fournisseurs" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-delivery"></i>
+                        <span>Fournisseurs</span>
+                    </a>
+                
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="/ventes" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-stats-up"></i>
+                        <span>Ventes</span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="/stocks" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-database"></i>
+                        <span>Stocks</span>
+                    </a>
+                </div>
+            </ul>
+            <ul class="sidebar-footer">
+                <div class="sidebar-item">
+                    <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                        <i class="lni lni-user"></i>
+                        <span>Mon compte</span>
+                    </a>
+                </div>
+                <div class="sidebar-item">
+                    <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link has-dropdown collapsed">
+                    <i class="lni lni-cogs"></i>
+                        <span>Paramètres</span>
+                    </a>
+                    </div>
+                    <div class="sidebar-item">
+                    <a routerLink="" routerLinkActive="active" ariaCurrentWhenActive="page" class="sidebar-link">
+                        <i class="lni lni-power-switch"></i>
+                        <span>Déconnexion</span>
+                    </a>
+                </div>
+            </ul>
+        </div>
     </div>
 </div>
