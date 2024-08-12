@@ -1,18 +1,21 @@
 <!-- <div class="produit" (click)="selectProduit()">   -->
 <div class="produit">  
-
+    
     <div class="column" id="nom">{{produit?.ref}}</div>
     <div class="column" id="prenom">{{produit?.categorie}}</div>
     <div class="column" id="prenom">{{produit?.code_ean}}</div>
     <div class="column" id="prenom">{{produit?.prix}}</div>
     <div class="column" id="prenom">{{produit?.stock}}</div>
+   <div class="button-container">
+
     <div class="column" id="remove-student" title="Delete student">
         <i class="fas fa-trash-alt"></i>
     </div>
-    <div class="column" id="remove-student" title="Update student">
+    <div class="column" id="remove-produit" title="Update produit">
         <i class="fas fa-pencil-alt"></i>
     </div>
     <!-- <div class="column" id="remove-student" title="Delete student">
         <i class="fas fa-trash-alt"></i>
     </div> -->
+   </div>
 </div>
