@@ -190,7 +190,6 @@
     color: #fff;
     border: 0;
     margin-left: 181px;
-    /* margin-right: 500px; */
 }
 
 .search-bar-container
@@ -203,11 +202,12 @@
 }
 
 .search-bar {
-    /* flex-grow: 1; */
-    /* max-width: 500px; */
     max-height: 30px;
     margin-left: 500px;
     margin-right: 50px;
     width: 100%;
     border-radius: 0;
+    border: 0;
+    padding: 0.5rem;
+    font-size: 1rem;
 }

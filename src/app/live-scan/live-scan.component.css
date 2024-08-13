@@ -78,7 +78,6 @@ p {
 }
 
 .flex-column {
-    /* background-size: cover; */
     height: 70px;
 }
 
@@ -92,8 +91,8 @@ p {
 }
 
 .main-container {
-    width: 65%; /* Ajustez cette valeur selon vos besoins */
-    max-width: 800px; /* Une largeur maximale pour les grands écrans */
+    width: 65%;
+    max-width: 800px;
     margin-left: 400px;
     margin-top: 40px;
 }
@@ -101,7 +100,7 @@ p {
 .right-section {
     width: 30%;
     margin-left: 80px;
-    padding-left: 20px; /* Ajouter de l'espace entre les deux sections */
+    padding-left: 20px;
     margin-top: 20px;
 }
 
@@ -194,7 +193,7 @@ p {
     border: 1px solid #80deea;
     padding: 15px;
     border-radius: 8px;
-    width: 100%; /* Ajusté pour s'adapter à la section droite */
+    width: 100%;
     margin-bottom: 20px;
 }
 
@@ -246,65 +245,60 @@ p {
     cursor: pointer;
 }
 
-/* Style pour centrer le contenu dans modal-footer */
 .modal-footer-content {
     display: flex;
     justify-content: center;
     width: 100%;
 }
 
-/* Style pour le bouton Ajouter */
 .btn-dark-green {
-    background-color: #004d00; /* Couleur verte foncée */
-    color: white; /* Couleur du texte */
-    border: none; /* Retirer la bordure */
+    background-color: #004d00;
+    color: white;
+    border: none;
 }
 
 .btn-dark-green:hover {
-    background-color: #004d00; /* Couleur de survol */
+    background-color: #004d00;
 }
 
-/* Couleur du bouton vert foncé */
 .btn-dark-green {
-    background-color: #004d00; /* Couleur vert foncé */
-    border-color: #004d00; /* Bordure de même couleur */
+    background-color: #004d00;
+    border-color: #004d00;
 }
 
 .btn-dark-green:hover {
-    background-color: #004d00; /* Couleur du bouton au survol */
-    border-color: #004d00; /* Bordure au survol */
+    background-color: #004d00;
+    border-color: #004d00;
 }
 
-/* Centrage du bouton dans le footer de la modal */
+
 .modal-footer {
-    justify-content: center; /* Centre tous les éléments du footer */
+    justify-content: center;
 }
 
-/* Couleur personnalisée pour le bouton Annuler */
+
 .btn-secondary {
-    background-color: #004d00; /* Vert foncé */
-    border-color: #004d00; /* Bordure verte foncée */
-    color: #ffffff; /* Couleur du texte en blanc pour contraster avec le vert foncé */
+    background-color: #004d00;
+    border-color: #004d00;
+    color: #ffffff;
 }
 
 .btn-secondary:hover {
-    background-color: #004d00; /* Teinte plus foncée au survol */
-    border-color: #004d00; /* Bordure plus foncée au survol */
+    background-color: #004d00;
+    border-color: #004d00;
 }
 
-/* Couleur personnalisée pour le bouton Continuer */
 .btn-danger {
-    background-color: #004d00; /* Vert foncé */
-    border-color: #004d00; /* Bordure verte foncée */
-    color: #ffffff; /* Couleur du texte en blanc pour contraster avec le vert foncé */
+    background-color: #004d00;
+    border-color: #004d00;
+    color: #ffffff
 }
 
 .btn-danger:hover {
-    background-color: #004d00; /* Teinte plus foncée au survol */
-    border-color: #004d00; /* Bordure plus foncée au survol */
+    background-color: #004d00;
+    border-color: #004d00;
 }
 
-/* Couleur spécifique pour le texte dans la modal Cancel Last Scan */
 .cancel-scan-text {
-    color: black; /* Couleur par défaut du texte pour enlever le vert */
+    color: black;
 }

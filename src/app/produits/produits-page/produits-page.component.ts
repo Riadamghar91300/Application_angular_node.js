@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
 import { SideBarComponent } from "../../side-bar/side-bar.component";
 import { ProduitNavBarComponent } from "../produit-nav-bar/produit-nav-bar.component";
-import { ProduitFormComponent } from '../produit-form/produit-form.component';
+import { ProduitFormComponent } from "../produit-form/produit-form.component";
 import { ProduitListComponent } from '../produit-list/produit-list.component';
+
+
 @Component({
   selector: 'app-produits-page',
   standalone: true,
