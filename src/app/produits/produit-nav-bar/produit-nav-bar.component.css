@@ -8,6 +8,7 @@
 
 .nav-item:active, .nav-item:hover, .nav-item:focus {
     border-radius: 25px 25px 0 0;
+    background-color: red;
 }
 .nav-link:active, .nav-link:hover, .nav-item:focus {
     border-radius: 25px 25px 0 0;
