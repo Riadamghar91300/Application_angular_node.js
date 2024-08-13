@@ -4,6 +4,7 @@
     background-color: #28c3bb;
     border-radius: 25px 25px 0 0;
     margin-right: 10px;
+    min-width: 100px;
 }
 
 .nav-item:active, .nav-item:hover, .nav-item:focus {
@@ -21,7 +22,7 @@
     /* margin-left: 250px; */
 }
 .nav {
-    margin-top: 20px;
+    margin-top: 80px;
     margin-left: 330px;
 }
 
@@ -29,5 +30,6 @@
 .nav-link {
     color: #126763;
     font-weight: bold;
+    
 }
 

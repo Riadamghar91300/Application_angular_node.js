@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
   selector: 'app-produit-nav-bar',
@@ -9,4 +9,14 @@ import { Component } from '@angular/core';
 })
 export class ProduitNavBarComponent {
 
+  @Output() showForm = new EventEmitter<void>();
+  @Output() showList = new EventEmitter<void>();
+
+  onShowForm() {
+    this.showForm.emit();
+  }
+
+  onShowList() {
+    this.showList.emit();
+  }
 }
