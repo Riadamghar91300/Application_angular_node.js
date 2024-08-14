@@ -1,28 +1,35 @@
-@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
-
 .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background-color: #28c3bb;
     border-radius: 25px 25px 0 0;
     margin-right: 10px;
     min-width: 100px;
+    width: 200px;
+    height: 40px;
+    border: 0;
+    color: #126661;
+    font-weight: bolder;
+    font-size: 15px;
 }
 
-.nav-item:active, .nav-item:hover, .nav-item:focus {
+.nav-item:hover, .nav-item:focus {
     border-radius: 25px 25px 0 0;
-    background-color: red;
+    background-color: #8dc7c7;
+    color: #126763;
+    cursor: pointer;
+    border: 0;
 }
-.nav-link:active, .nav-link:hover, .nav-item:focus {
-    border-radius: 25px 25px 0 0;
-}
-
 
 /* tracer une barre en bas de la barre d'une couleur différents */
-.items {
+.nav-bar {
     border-bottom: 5px solid #28c3bb;
-    /* margin-left: 250px; */
-}
-.nav {
     margin-top: 80px;
+}
+.items-container {
+    display: flex;
+    flex-direction: row;    
     margin-left: 330px;
 }
 

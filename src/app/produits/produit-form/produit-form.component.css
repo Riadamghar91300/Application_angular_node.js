@@ -35,7 +35,7 @@ p {
 .card {
     border: 5px solid  #28c3bb; 
     margin-top: 20px;
-    max-width: 900px; /* Limite la largeur de la carte */
+    max-width: 900px;
 }
 
 .barcode-image {
@@ -45,7 +45,6 @@ p {
 
 .form-control {
     border: 2px solid  #28c3bb;
-      /* Vert foncé */
 }
 
 textarea {
@@ -55,8 +54,6 @@ textarea {
 }
 
 
-
-/* Adjust margin for barcode image */
 .form-group.d-flex img {
     margin-left: 20px;
 }
@@ -67,17 +64,17 @@ textarea {
 
 .center-form-container {
     margin: 0 auto;
-    padding: 20px; /* Ajoute un padding pour augmenter la hauteur du formulaire */
+    padding: 20px;
 }
 
 #nom-produit {
-    width: 200%; /* ou la largeur souhaitée en px ou en % */
+    width: 200%;
 }
 
 .card-body {
-    margin-left: 300px; /* Ajustez cette valeur selon vos besoins */
+    margin-left: 300px;
 }
 
 .content {
-    padding-left: 100px; /* Ajoutez cette ligne si vous voulez également ajuster le padding */
+    padding-left: 100px;
 }

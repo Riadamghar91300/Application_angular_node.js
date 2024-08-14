@@ -14,7 +14,7 @@ import { CommonModule } from '@angular/common';
     styleUrl: './produits-page.component.css'
 })
 export class ProduitsPageComponent {
-    isFormVisible: boolean = false;
+    isFormVisible: boolean = true;
 
     showForm() {
         this.isFormVisible = true;
