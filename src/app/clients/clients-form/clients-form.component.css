@@ -1,0 +1,131 @@
+
+@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
+
+body {
+    margin: auto;
+    padding: auto;
+    font-size: 14px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+}
+ 
+p {
+    color: rgb(55, 122, 118);
+}
+ 
+
+ 
+.content {
+    padding: 30px;
+}
+ 
+.navbar-brand {
+    color: white;
+}
+ 
+.img-fluid {
+    height: 50px;
+    margin-left: 148px;
+}
+ 
+
+
+.card {
+    border: 5px solid  #28c3bb; 
+    margin-top: 20px;
+    width: 100%;/* Limite la largeur de la carte */
+}
+
+.barcode-image {
+    width: 100%;
+    max-width: 200px;
+}
+
+.form-control {
+    border: 2px solid  #28c3bb;
+      /* Vert foncé */
+      
+}
+
+textarea {
+    resize: vertical;
+
+    
+}
+
+
+.form-group.d-flex img {
+    margin-left: 20px;
+}
+
+.card-title-center {
+    text-align: center;
+}
+
+.center-form-container {
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#nom-produit {
+    width: 200%;
+}
+
+
+
+.content {
+    padding-left: 250px; /* Ajoutez cette ligne si vous voulez également ajuster le padding */
+}
+
+label {
+    font-weight: bold;
+  
+}
+
+.image-upload-container {
+    background-image: url('../../../assets/background.png');
+    background-size: cover; /* L'image couvrira toute la div */
+    background-repeat: no-repeat; /* Empêche l'image de se répéter */
+    height: 200px; /* Ajustez cette valeur en fonction de la taille souhaitée de la div */
+    margin-left: 800px; /* Ajustez cette valeur pour décaler davantage la div vers la droite */
+    display: flex;
+    justify-content: center; /* Centre le contenu horizontalement */
+    align-items: center; /* Centre le contenu verticalement */
+    text-align: center; /* Centre le texte si celui-ci est sur plusieurs lignes */
+    
+}
+
+
+#image-upload-label.espace {
+    margin-left: 30px;
+}
+
+
+input[type="file"] {
+    display: none;
+}
+
+#image-upload-label {
+    display: inline-block;
+    font-size: 18px;
+    color: aliceblue;
+    background-color: #00605c;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+
+.btn-primary {
+    background-color:#126661; /* Couleur de fond du bouton "Enregistrer" */
+    border-color: #126661; /* Couleur de bordure du bouton "Enregistrer" */
+}
+
+.btn-secondary {
+    background-color: #126661; /* Couleur de fond du bouton "Réinitialiser" */
+    border-color:#126661; /* Couleur de bordure du bouton "Réinitialiser" */
+}
+
+.btn-reset {
+    margin-left: 20px; /* Espacement entre les boutons */
+}

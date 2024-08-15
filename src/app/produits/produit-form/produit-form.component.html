@@ -1,4 +1,4 @@
-<div class="container-fluid">
+<div class="container-fluid ">
     <div class="row">
         <div class="col-md-10 content">
             <div class="card mt-3 center-form-container">
@@ -14,9 +14,10 @@
                                 <div class="form-group image-upload-container">
                                     <label id="label-1"> Ajouter une image du produit</label>
                                     <input type="file" id="image-upload" (change)="onFileSelected($event)" class="form-control-file" accept="image/*">
-                                    <label for="image-upload" id="image-upload-label">Importer</label>
+                                    <label for="image-upload" id="image-upload-label" class="espace">Importer</label>
                                     <img [src]="imagePreview" alt="Prévisualisation de l'image" *ngIf="imagePreview">
                                 </div>
+                                
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
                                         <label for="code-ean13">Code EAN13</label>
@@ -95,6 +96,8 @@
                                     <textarea class="form-control" id="description" name="description" rows="4"></textarea>
                                 </div>
                                 <button type="submit" class="btn btn-primary">Enregistrer</button>
+                                <button type="reset" class="btn btn-secondary btn-reset">Réinitialiser</button>
+
                             </form>
                         </div>
                     </div>

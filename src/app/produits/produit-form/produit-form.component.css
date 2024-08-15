@@ -1,4 +1,18 @@
+
 @import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
+
+body {
+    margin: auto;
+    padding: auto;
+    font-size: 14px;
+    font-family: 'Arial', sans-serif;
+    background-color: #fff;
+}
+ 
+p {
+    color: rgb(55, 122, 118);
+}
+ 
 
  
 .content {
@@ -30,6 +44,7 @@
 .form-control {
     border: 2px solid  #28c3bb;
       /* Vert foncé */
+      
 }
 
 textarea {
@@ -68,10 +83,22 @@ label {
 }
 
 .image-upload-container {
-    background-image: url('../../../assets/image_background.jpg');
+    background-image: url('../../../assets/background.png');
+    background-size: cover; /* L'image couvrira toute la div */
+    background-repeat: no-repeat; /* Empêche l'image de se répéter */
+    height: 200px; /* Ajustez cette valeur en fonction de la taille souhaitée de la div */
+    margin-left: 800px; /* Ajustez cette valeur pour décaler davantage la div vers la droite */
+    display: flex;
+    justify-content: center; /* Centre le contenu horizontalement */
+    align-items: center; /* Centre le contenu verticalement */
+    text-align: center; /* Centre le texte si celui-ci est sur plusieurs lignes */
+    
 }
 
 
+#image-upload-label.espace {
+    margin-left: 30px;
+}
 
 
 input[type="file"] {
@@ -86,4 +113,19 @@ input[type="file"] {
     padding: 10px;
     border-radius: 10px;
     cursor: pointer;
+}
+
+
+.btn-primary {
+    background-color:#126661; /* Couleur de fond du bouton "Enregistrer" */
+    border-color: #126661; /* Couleur de bordure du bouton "Enregistrer" */
+}
+
+.btn-secondary {
+    background-color: #126661; /* Couleur de fond du bouton "Réinitialiser" */
+    border-color:#126661; /* Couleur de bordure du bouton "Réinitialiser" */
+}
+
+.btn-reset {
+    margin-left: 20px; /* Espacement entre les boutons */
 }
