@@ -3,7 +3,7 @@ import { AfterViewInit, Component } from '@angular/core';
 import { RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { SideBarComponent } from "../side-bar/side-bar.component";
 import { AboutComponent } from "../about/about.component";
-import { LiveScanComponent } from "../live-scan/live-scan.component";
+import { LiveScanComponent } from "../live-scan/live-scan/live-scan.component";
 
 @Component({
   selector: 'app-home',

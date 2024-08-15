@@ -1,15 +1,4 @@
-body {
-    margin: auto;
-    padding: auto;
-    font-size: 14px;
-    font-family: 'Arial', sans-serif;
-    background-color: #fff;
-}
- 
-p {
-    color: rgb(55, 122, 118);
-}
- 
+@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
 
  
 .content {
@@ -76,4 +65,25 @@ textarea {
 label {
     font-weight: bold;
   
+}
+
+.image-upload-container {
+    background-image: url('../../../assets/image_background.jpg');
+}
+
+
+
+
+input[type="file"] {
+    display: none;
+}
+
+#image-upload-label {
+    display: inline-block;
+    font-size: 18px;
+    color: aliceblue;
+    background-color: #00605c;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
 }

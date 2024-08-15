@@ -1,6 +1,5 @@
 <div class="container-fluid">
     <div class="row">
-
         <div class="col-md-10 content">
             <div class="card mt-3 center-form-container">
                 <div class="tab-content">
@@ -12,10 +11,11 @@
                                     <label for="code-barre" class="mr-3">Code barre</label>
                                     <img src="assets/QR_code.png" alt="Code Barre" class="img-fluid barcode-image" style="width: 200px; height: 150px;">
                                 </div>
-                                <div class="form-group">
-                                    <label for="image-upload">Importer</label>
+                                <div class="form-group image-upload-container">
+                                    <label id="label-1"> Ajouter une image du produit</label>
                                     <input type="file" id="image-upload" (change)="onFileSelected($event)" class="form-control-file" accept="image/*">
-                                    <img [src]="imagePreview" alt="Prévisualisation de l'image" *ngIf="imagePreview" style="width: 200px; height: 150px; margin-top: 10px;">
+                                    <label for="image-upload" id="image-upload-label">Importer</label>
+                                    <img [src]="imagePreview" alt="Prévisualisation de l'image" *ngIf="imagePreview">
                                 </div>
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
@@ -104,9 +104,3 @@
     </div>
 </div>
 
-<!-- <div class="c2-r1">
-    <label id="label-1"> Ajouter une image du produit</label>
-    <input type="file" id="image-upload" (change)="onFileSelected($event)" class="form-control-file" accept="image/*">
-    <label for="image-upload" id="image-upload-label">Importer</label>
-    <img [src]="imagePreview" alt="Prévisualisation de l'image" *ngIf="imagePreview">
-</div> -->
