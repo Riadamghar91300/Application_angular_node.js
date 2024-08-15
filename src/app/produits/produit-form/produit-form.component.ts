@@ -1,5 +1,6 @@
 import { CommonModule } from '@angular/common';
 import { Component } from '@angular/core';
+import { log } from 'node:console';
 
 @Component({
   selector: 'app-produit-form',
