@@ -1,10 +1,9 @@
-
 <div class="wrapper">
     <div class="header">
         <button id="toggle-button" type="button" (click)="toggleSidebar()">
             <span class="toggle-button">menu</span>
         </button>
-        <div class="logo-container">
+        <div class="logo-container" [class.logo-expanded]="isExpanded">
             <img src="../../assets/logo_avehri_home.png" alt="Logo">
         </div>
         <div class="search-bar-container">

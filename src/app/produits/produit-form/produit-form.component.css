@@ -25,17 +25,12 @@ p {
     margin-left: 148px;
 }
  
-.sidebar a .fas.fa-angle-right {
-    position: absolute;
-    right: 20px;
-    top: 50%;
-    transform: translateY(-50%);
-}
+
 
 .card {
     border: 5px solid  #28c3bb; 
     margin-top: 20px;
-    max-width: 900px;
+    width: 100%;/* Limite la largeur de la carte */
 }
 
 .barcode-image {
@@ -45,6 +40,7 @@ p {
 
 .form-control {
     border: 2px solid  #28c3bb;
+      /* Vert foncé */
 }
 
 textarea {
@@ -71,10 +67,15 @@ textarea {
     width: 200%;
 }
 
-.card-body {
-    margin-left: 300px;
-}
+
 
 .content {
-    padding-left: 100px;
+    padding-left: 250px; /* Ajoutez cette ligne si vous voulez également ajuster le padding */
 }
+
+label {
+    font-weight: bold;
+  
+}
+
+

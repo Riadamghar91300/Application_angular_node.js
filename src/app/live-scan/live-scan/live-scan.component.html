@@ -7,18 +7,19 @@
                 <div class="container">
                     <div class="scanner">
                         <div class="qr-code-container">
-                            <img src="assets\QR_code.png" alt="Barcode">
+                            <img src="assets/QR_code.png" alt="Barcode">
                         </div>
                     </div>
                     <div class="buttons">
                         <div class="button-row">
-                            <button id="openManualCodeModal" class="dark-green-text">Code manuel</button>
+                            <!-- Bouton pour ouvrir la modal Code Manuel -->
+                            <button id="openManualCodeModal" class="dark-green-text" (click)="showManualCodeModal = true">Code manuel</button>
                             <button class="dark-green-text">Paiement</button>
                         </div>
                         <div class="button-row">
                             <button id="openNoCodeModal" class="dark-green-text">Produit sans code</button>
-                            <img src="assets\carte_bancaire.png" class="carte">
-                            <img src="assets\espces.png" class="especes">
+                            <img src="assets/carte_bancaire.png" class="carte">
+                            <img src="assets/espces.png" class="especes">
                         </div>
                         <div class="button-row">
                             <button id="openCancelScanModal" class="dark-green-text">Annuler scan</button>
@@ -111,6 +112,8 @@
         </div>
     </div>
 </div>
+
+
 
 <div id="cancelScanModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="cancelScanModalLabel" aria-hidden="true">
     <div class="modal-dialog" role="document">

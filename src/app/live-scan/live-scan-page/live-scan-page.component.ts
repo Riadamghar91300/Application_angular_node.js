@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
-import { SideBarComponent } from "../side-bar/side-bar.component";
-import { LiveScanComponent } from "./live-scan.component";
+import { SideBarComponent } from "../../side-bar/side-bar.component";
+import { LiveScanComponent } from "../live-scan/live-scan.component";
+
 
 
 @Component({

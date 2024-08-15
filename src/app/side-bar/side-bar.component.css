@@ -67,6 +67,7 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+    transition: width 0.3s ease;
     background: -webkit-linear-gradient(
         to bottom,
         #26bcb4,    
@@ -191,6 +192,12 @@
     border: 0;
     margin-left: 181px;
 }
+
+.logo-container.logo-expanded {
+    margin-left: 200px; /* Ajustez cette valeur en fonction de la largeur de votre sidebar */
+}
+
+
 
 .search-bar-container
 {

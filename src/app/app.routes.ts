@@ -2,7 +2,7 @@ import { Routes } from '@angular/router';
 import { AboutComponent } from './about/about.component';
 import { ContactComponent } from './contact/contact.component';
 import { HomeComponent } from './home/home.component';
-import { LiveScanComponent } from './live-scan/live-scan.component';
+import { LiveScanComponent } from './live-scan/live-scan/live-scan.component';
 import { LoginComponent } from './login/login.component';
 import { NotFoundComponent } from './not-found/not-found.component';
 import { ProduitListComponent } from './produits/produit-list/produit-list.component';
@@ -15,15 +15,15 @@ import { FournisseursPageComponent } from './fournisseurs/fournisseurs-page/four
 import { ProduitsPageComponent } from './produits/produits-page/produits-page.component';
 
 export const routes: Routes = [
-  { path: '', component: HomeComponent },
+  { path: '', redirectTo: 'login', pathMatch: 'full' },
+  { path: 'login', component: LoginComponent },
   { path: 'home', component: HomeComponent },
   { path: 'about', component: AboutComponent },
   { path: 'clients', component: ClientsPageComponent },
   { path: 'contact', component: ContactComponent },
   { path: 'fournisseurs', component: FournisseursPageComponent },
   { path: 'live-scan', component: LiveScanComponent },
-  { path: 'login', component: LoginComponent },
-  { path: 'produits', component: ProduitsPageComponent },
+    { path: 'produits', component: ProduitsPageComponent },
   { path: 'liste-produits', component: ProduitListComponent },
   { path: 'produit-form', component: ProduitFormComponent },
   { path: 'sign-up', component: SignUpComponent },

@@ -1,0 +1,57 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center the container vertically */
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.background-image {
+    position: fixed;
+    bottom: 0; /* Position the image at the bottom */
+    left: 50%; /* Center the image horizontally */
+    transform: translateX(-50%); /* Center the image horizontally */
+    width: 100%; /* Adjust the width as needed */
+    height: 80%; /* Adjust the height as needed */
+    object-fit: cover;
+    z-index: -1; /* Place the image behind other elements */
+}
+
+.container {
+    background-color: rgba(255, 255, 255, 0.8); /* Fond blanc semi-transparent */
+    padding: 20px;
+    border-radius: 10px;
+    z-index: 1; /* Assure que la div est au-dessus de l'image de fond */
+    position: relative; /* Permet d'utiliser z-index */
+    margin-top: 20px; /* Espace au-dessus du container */
+    color: #000; /* Couleur du texte en noir */
+}
+
+h1 {
+    font-size: 50px;
+}
+
+p {
+    font-size: 20px;
+}
+
+.btn {
+    background-color: #008CBA;
+    color: white;
+    padding: 15px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 20px;
+    margin-top: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #005f75;
+}
