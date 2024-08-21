@@ -1,4 +1,4 @@
-.produit{
+.clients{
     display: flex ;
     direction: column ;
     align-items: center ;
@@ -9,4 +9,5 @@
     direction: column ;
     align-items: center ;
     justify-content: space-between ;
+    
 }

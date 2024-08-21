@@ -7,6 +7,8 @@ body {
     font-size: 14px;
     font-family: 'Arial', sans-serif;
     background-color: #fff;
+    
+  
 }
  
 p {
@@ -34,6 +36,7 @@ p {
     border: 5px solid  #28c3bb; 
     margin-top: 20px;
     width: 100%;/* Limite la largeur de la carte */
+  
 }
 
 .barcode-image {
@@ -65,6 +68,8 @@ textarea {
 .center-form-container {
     margin: 0 auto;
     padding: 20px;
+    margin-left: 100px;
+    
 }
 
 #nom-produit {

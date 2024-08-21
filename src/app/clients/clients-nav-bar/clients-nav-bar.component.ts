@@ -1,7 +1,7 @@
 import { Component, EventEmitter, Output } from '@angular/core';
 
 @Component({
-  selector: 'app-produit-nav-bar',
+  selector: 'app-clients-nav-bar',
   standalone: true,
   imports: [],
   templateUrl: './clients-nav-bar.component.html',

@@ -1,5 +1,5 @@
-import { Component } from '@angular/core';
-import { Clients} from '../../../models/produit';
+import { Component, Input } from '@angular/core';
+import { Clients} from '../../../models/client';
 
 @Component({
   selector: 'app-clients',
@@ -11,4 +11,6 @@ import { Clients} from '../../../models/produit';
 export class ClientsComponent {
   @Input()
   client?: Clients;
+
+  constructor() { }
 }

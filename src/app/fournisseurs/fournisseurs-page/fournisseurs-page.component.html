@@ -1,1 +1,8 @@
-<app-side-bar></app-side-bar>
+<app-side-bar class="app-side-bar"></app-side-bar>
+<app-fournisseurs-nav-bar (showForm)="showForm()" (showList)="showList()"></app-fournisseurs-nav-bar>
+
+<div class="content">
+  <app-fournisseurs-form *ngIf="isFormVisible"></app-fournisseurs-form>
+  <app-fournisseurs-list *ngIf="!isFormVisible"></app-fournisseurs-list>
+</div>
+

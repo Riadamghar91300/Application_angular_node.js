@@ -1,5 +1,5 @@
 import { Clients} from '../models/client';
-export const PRODUITS_MOCKED: Clients [] = [
+export const CLIENTS_MOCKED: Clients [] = [
     { ref: '#1', categorie: 'Fruits', nom: 'Banane', code_ean: 1234567890123, prix: 1.99, stock: 100 },
     { ref: '#2', categorie: 'Fruits', nom: 'Pomme', code_ean: 1234567890124, prix: 2.99, stock: 200 },
     { ref: '#3', categorie: 'Fruits', nom: 'Orange', code_ean: 1234567890125, prix: 3.99, stock: 300 },

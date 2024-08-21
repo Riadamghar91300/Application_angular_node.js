@@ -110,3 +110,12 @@
 .text-center a:hover {
     text-decoration: underline;
 }
+
+.signup-link{
+    color:  #008080; 
+    font-size: 14px;
+    text-decoration: underline; 
+}
+.lien_about{
+    color:  #008080;
+}

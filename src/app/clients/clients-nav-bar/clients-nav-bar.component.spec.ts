@@ -1,5 +1,4 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
 import { ClientsNavBarComponent } from './clients-nav-bar.component';
 
 describe('ClientsNavBarComponent', () => {

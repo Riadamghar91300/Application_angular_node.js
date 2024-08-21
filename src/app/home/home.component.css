@@ -1,0 +1,190 @@
+@import url("https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css");
+@import url("https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css");
+ 
+p{
+    color: rgb(55, 122, 118);
+    margin-bottom: -2rem;
+}
+ 
+span{
+    float: right;
+}
+.wrapper {
+    display: flex;
+    min-height: 100vh; /* Assure que la wrapper prend toute la hauteur de la vue */
+   
+}
+.main-content {
+    width: 100%;
+    margin-left: 70px; /* Espace pour le sidebar */
+    transition: margin-left 0.35s ease-in-out;
+    z-index: 0;
+}
+.main {
+    min-height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 80px;
+    background-color: #fff;
+   
+}
+
+
+
+
+
+
+ 
+@media screen and (max-width: 1358px) {
+    .search-bar {
+        max-width: 420px;
+        max-height: 30px;
+        margin-left: 34rem;
+    }
+}
+ 
+@media screen and (max-width: 1200px) {
+    .search-bar {
+        max-width: 200px;
+        max-height: 30px;
+        margin-left: 10rem;
+    }
+}
+ 
+@media screen and (max-width: 900px) {
+    .search-bar {
+        max-width: 110px;
+        max-height: 30px;
+        margin-left: 10rem;
+    }
+}
+
+.cards-container {
+    
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: flex-end; /* Toutes les cartes seront alignées à droite */
+        margin-right: 520px;
+    }
+    
+
+.card {
+    background-color: rgb(191, 237, 235);
+    background-size: cover;
+    border-color: rgba(180, 220, 255, 0.8);
+    border: 1px solid #e0e0e0;
+    border-radius: 0.5rem;
+    padding: 0.30rem;
+    padding-bottom: 0rem;
+    /* flex: 1 1 calc(33.333% - 1rem); Trois cartes par ligne par défaut */
+    box-sizing: border-box;
+    position: relative;
+}
+ 
+.new-row {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+ 
+.stacked-cards {
+    display: flex;
+    flex-direction: column;
+  }
+ 
+.stacked-cards .card {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+ 
+.stacked-cards .card.mb-1 {
+    margin-bottom: 0.5rem;
+}
+ 
+#text-success{
+    color: rgb(119, 191, 27) !important;
+}
+#text-danger{
+    color: rgb(246, 21, 21) !important;
+}
+.card h5{
+    font-size: 1.5rem;
+    color: rgba(55, 122, 118, 1);
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 1px;
+    margin-bottom: 0.6px;      
+    font-weight: bold;
+}
+ 
+.card h6{
+    font-size: 1.2rem;
+    color: rgba(55, 122, 118, 1);
+    text-align: center;
+    margin-bottom: 0.6px;      
+    font-weight: bold;
+}
+ 
+.badge-danger {
+    background-color: rgba(238, 106, 106, 1);
+   
+}
+ 
+.badge-warning {
+    background-color: rgba(244, 183, 141, 1);
+}
+ 
+.burger-menu-button{
+    overflow: hidden;
+}
+/* Ajustement des cartes pour les écrans plus petits */
+@media (max-width: 1210px) {
+   
+   
+    #sidebar.expand {
+        width: 260px;
+    }
+   
+    #sidebar.expand + .main-content {
+        margin-left: 260px;
+    }
+ 
+   
+   
+    .card {
+        flex: 1 1 100%; /* Une carte par ligne */
+    }
+ 
+   
+   
+    p{
+        text-align: center;
+    }
+}
+@media (max-width: 767.98px) {
+    .card {
+        flex: 1 1 100%; /* Une carte par ligne */
+    }
+}
+ 
+@media (max-width: 990px){
+    #sidebar {
+        width: 0;
+        min-width: 0;
+        overflow: hidden;
+    }
+ 
+    .wrapper{
+        margin-left: -4rem;
+    }
+ 
+   
+}
+ 
+
+
+

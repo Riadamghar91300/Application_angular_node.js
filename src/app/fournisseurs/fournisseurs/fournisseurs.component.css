@@ -1,0 +1,13 @@
+.fournisseurs{
+    display: flex ;
+    direction: column ;
+    align-items: center ;
+    justify-content: space-between ;
+}
+.button-container{
+    display: flex ;
+    direction: column ;
+    align-items: center ;
+    justify-content: space-between ;
+    
+}

@@ -13,16 +13,21 @@
                     <div class="buttons">
                         <div class="button-row">
                             <!-- Bouton pour ouvrir la modal Code Manuel -->
-                            <button id="openManualCodeModal" class="dark-green-text" (click)="showManualCodeModal = true">Code manuel</button>
+                            <button id="openManualCodeModal" class="dark-green-text" (click)="openManualCodeModal()">Code manuel</button>
                             <button class="dark-green-text">Paiement</button>
                         </div>
+
+
+
                         <div class="button-row">
-                            <button id="openNoCodeModal" class="dark-green-text">Produit sans code</button>
+                            <button id="openNoCodeModal" class="dark-green-text" (click)="openNoCodeModal()">Produit sans code</button>
                             <img src="assets/carte_bancaire.png" class="carte">
                             <img src="assets/espces.png" class="especes">
                         </div>
+
+
                         <div class="button-row">
-                            <button id="openCancelScanModal" class="dark-green-text">Annuler scan</button>
+                            <button id="openCancelScanModal" class="dark-green-text" (click)="openCancelScanModal()">Annuler scan</button>
                         </div>
                     </div>
                 </div>
@@ -60,41 +65,51 @@
         </div>
     </div>
 
-
-    <div id="manualCodeModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="manualCodeModalLabel" aria-hidden="true">
-    <div class="modal-dialog" role="document">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h5 class="modal-title" id="manualCodeModalLabel">Ajouter code barre manuellement</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                    <span aria-hidden="true">&times;</span>
-                </button>
-            </div>
-            <div class="modal-body">
-                <form>
-                    <div class="form-group">
-                        <label for="ean13Code">Entrez code EAN13 à 13 chiffres<br>
-                        Exemple : 59068945241</label>
-                        <input type="text" class="form-control" id="ean13Code" placeholder="">
+    <!-- Modal pour entrer un code manuel -->
+    <div *ngIf="showManualCodeModal" id="manualCodeModal" class="modal fade show" tabindex="-1" role="dialog" aria-labelledby="manualCodeModalLabel" aria-hidden="true" style="display: block;">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="manualCodeModalLabel">Ajouter code barre manuellement</h5>
+                    <button type="button" class="close" aria-label="Close" (click)="closeManualCodeModal()">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="form-group">
+                            <label for="ean13Code">Entrez code EAN13 à 13 chiffres<br>
+                            Exemple : 59068945241</label>
+                            <input type="text" class="form-control" id="ean13Code" placeholder="">
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <div class="modal-footer-content">
+                        <button type="button" class="btn btn-primary btn-dark-green">Ajouter</button>
                     </div>
-                </form>
-            </div>
-            <div class="modal-footer">
-                <!-- Conteneur pour centrer le bouton Ajouter -->
-                <div class="modal-footer-content">
-                    <button type="button" class="btn btn-primary btn-dark-green">Ajouter</button>
                 </div>
             </div>
         </div>
     </div>
 </div>
 
-<div id="noCodeModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="noCodeModalLabel" aria-hidden="true">
+
+
+
+
+
+
+
+
+
+ <!-- Modal pour entrer un produit sans code -->
+ <div *ngIf="showNoCodeModal" id="noCodeModal" class="modal fade show" tabindex="-1" role="dialog" aria-labelledby="noCodeModalLabel" aria-hidden="true" style="display: block;">
     <div class="modal-dialog" role="document">
         <div class="modal-content">
             <div class="modal-header">
                 <h5 class="modal-title" id="noCodeModalLabel">Ajouter produit sans code</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <button type="button" class="close" aria-label="Close" (click)="closeNoCodeModal()">
                     <span aria-hidden="true">&times;</span>
                 </button>
             </div>
@@ -115,12 +130,14 @@
 
 
 
-<div id="cancelScanModal" class="modal fade" tabindex="-1" role="dialog" aria-labelledby="cancelScanModalLabel" aria-hidden="true">
+
+   <!-- Modal pour annuler le dernier scan -->
+   <div *ngIf="showCancelScanModal" id="cancelScanModal" class="modal fade show" tabindex="-1" role="dialog" aria-labelledby="cancelScanModalLabel" aria-hidden="true" style="display: block;">
     <div class="modal-dialog" role="document">
         <div class="modal-content">
             <div class="modal-header">
                 <h5 class="modal-title" id="cancelScanModalLabel">Annuler dernier scan</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <button type="button" class="close" aria-label="Close" (click)="closeCancelScanModal()">
                     <span aria-hidden="true">&times;</span>
                 </button>
             </div>
@@ -128,7 +145,7 @@
                 <p>Vous êtes sur le point d'annuler le dernier scan. Toutes les données enregistrées seront supprimées. Êtes-vous sûr de vouloir continuer ?</p>
             </div>
             <div class="modal-footer">
-                <button type="button" class="btn btn-secondary" data-dismiss="modal">Annuler</button>
+                <button type="button" class="btn btn-secondary" (click)="closeCancelScanModal()">Annuler</button>
                 <button type="button" class="btn btn-danger">Continuer</button>
             </div>
         </div>

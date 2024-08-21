@@ -1,16 +1,17 @@
 import { Injectable } from '@angular/core';
 import { Clients } from '../../models/client';
-import { PRODUITS_MOCKED } from '../../mocks/client.mock';
+import { CLIENTS_MOCKED } from '../../mocks/client.mock';
 import { BehaviorSubject } from 'rxjs';
 
 @Injectable({
   providedIn: 'root'
 })
-export class ProduitService {
+export class ClientsService {
 
-  private listeProduits:Clients [] = PRODUITS_MOCKED;
+  private listeClients:Clients [] = CLIENTS_MOCKED;
 
-  public produit$: BehaviorSubject<Clients[]> = new BehaviorSubject(this.listeClient);
+  public produit$: BehaviorSubject<Clients[]> = new BehaviorSubject(this.listeClients);
+  clients$: any;
 
   constructor() { }
 }

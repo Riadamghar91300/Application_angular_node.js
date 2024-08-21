@@ -1,12 +1,9 @@
 import { Component } from '@angular/core';
-import { SideBarComponent } from '../side-bar/side-bar.component';
 
 @Component({
   selector: 'app-about',
   standalone: true,
-  imports: [
-    SideBarComponent
-  ],
+  imports: [],
   templateUrl: './about.component.html',
   styleUrl: './about.component.css'
 })

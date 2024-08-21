@@ -3,13 +3,13 @@ import { Component } from '@angular/core';
 import { log } from 'node:console';
 
 @Component({
-  selector: 'app-produit-form',
+  selector: 'app-clients-form',
   standalone: true,
   imports: [CommonModule],
   templateUrl: './clients-form.component.html',
   styleUrl: './clients-form.component.css'
 })
-export class ProduitFormComponent {
+export class ClientsFormComponent {
 
   imagePreview: string | ArrayBuffer | null = null;
 

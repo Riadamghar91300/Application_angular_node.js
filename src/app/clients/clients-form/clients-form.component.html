@@ -1,4 +1,3 @@
-<p>clients-form works!</p>
 <div class="container-fluid ">
     <div class="row">
         <div class="col-md-10 content">
@@ -6,94 +5,74 @@
                 <div class="tab-content">
                     <div class="tab-pane fade show active" id="nouveau-produit">
                         <div class="card-body">
-                            <h2 class="card-title card-title-center">Ajout d'un nouveau produit</h2>
+                            <h2 class="card-title card-title-center">Ajout d'un nouveau Client</h2>
                             <form >
-                                <div class="form-group d-flex align-items-center">
-                                    <label for="code-barre" class="mr-3">Code barre</label>
-                                    <img src="assets/QR_code.png" alt="Code Barre" class="img-fluid barcode-image" style="width: 200px; height: 150px;">
-                                </div>
-                                <div class="form-group image-upload-container">
-                                    <label id="label-1"> Ajouter une image du produit</label>
-                                    <input type="file" id="image-upload" (change)="onFileSelected($event)" class="form-control-file" accept="image/*">
-                                    <label for="image-upload" id="image-upload-label" class="espace">Importer</label>
-                                    <img [src]="imagePreview" alt="Prévisualisation de l'image" *ngIf="imagePreview">
+                                <div class="radio-options">
+                                    <label style="margin-right: 100px; display: inline-block; cursor: pointer;">
+                                        <input type="radio" name="user_type" value="professionnel" style="margin-right: 5px;">
+                                        Professionnel
+                                    </label>
+                                    <label style="display: inline-block; cursor: pointer;">
+                                        <input type="radio" name="user_type" value="particulier" style="margin-right: 5px;">
+                                        Particulier
+                                    </label>
                                 </div>
                                 
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
-                                        <label for="code-ean13">Code EAN13</label>
+                                        <label for="code-ean13">société</label>
                                         <input type="text" class="form-control" id="code-ean13" name="code-ean13">
                                     </div>
                                 </div>
+        
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
-                                        <label for="nom-produit">Nom du produit</label>
-                                        <input type="text" class="form-control" id="nom-produit" name="nom-produit">
-                                    </div>
-                                </div>
-                                <div class="form-row">
-                                    <div class="form-group col-md-6">
-                                        <label for="categorie">Catégorie</label>
+                                        <label for="categorie">Nom</label>
                                         <select id="categorie" class="form-control" name="categorie">
                                         </select>
                                     </div>
                                     <div class="form-group col-md-6">
-                                        <label for="reference-produit">Référence produit</label>
+                                        <label for="reference-produit">Prénom</label>
                                         <input type="text" class="form-control" id="reference-produit" name="reference-produit">
                                     </div>
                                 </div>
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
-                                        <label for="fournisseur">Fournisseur</label>
+                                        <label for="fournisseur">Réference</label>
                                         <select id="fournisseur" class="form-control" name="fournisseur">
                                         </select>
                                     </div>
                                     <div class="form-group col-md-6">
-                                        <label for="reference-fournisseur">Référence fournisseur</label>
+                                        <label for="reference-fournisseur">Télephone</label>
                                         <input type="text" class="form-control" id="reference-fournisseur" name="reference-fournisseur">
                                     </div>
                                 </div>
                                 <div class="form-row">
                                     <div class="form-group col-md-6">
-                                        <label for="conditionnement">Conditionnement</label>
+                                        <label for="conditionnement">Email</label>
                                         <input type="text" class="form-control" id="conditionnement" name="conditionnement">
                                     </div>
-                                    <div class="form-group col-md-6">
-                                        <label for="date-peremption">Date de péremption</label>
-                                        <input type="date" class="form-control" id="date-peremption" name="date-peremption">
-                                    </div>
+                                   
                                 </div>
                                 <div class="form-row">
                                     <div class="form-group col-md-4">
-                                        <label for="prix-ht">Prix HT</label>
+                                        <label for="prix-ht">Adresse</label>
                                         <input type="text" class="form-control" id="prix-ht" name="prix-ht">
                                     </div>
-                                    <div class="form-group col-md-4">
-                                        <label for="tva-appliquee">TVA appliquée</label>
-                                        <input type="text" class="form-control" id="tva-appliquee" name="tva-appliquee">
-                                    </div>
-                                    <div class="form-group col-md-4">
-                                        <label for="prix-ttc">Prix TTC</label>
-                                        <input type="text" class="form-control" id="prix-ttc" name="prix-ttc">
-                                    </div>
+    
                                 </div>
                                 <div class="form-row">
                                     <div class="form-group col-md-4">
-                                        <label for="prix-achat">Prix d'achat</label>
+                                        <label for="prix-achat">Ville</label>
                                         <input type="number" step="0.01" class="form-control" id="prix-achat" name="prix-achat">
                                     </div>
                                     <div class="form-group col-md-4">
-                                        <label for="prix-vente">Prix de vente</label>
-                                        <input type="number" step="0.01" class="form-control" id="prix-vente" name="prix-vente">
-                                    </div>
-
-                                    <div class="form-group col-md-4">
-                                        <label for="prix-vente">Quantité</label>
+                                        <label for="prix-vente">Code postale</label>
                                         <input type="number" step="0.01" class="form-control" id="prix-vente" name="prix-vente">
                                     </div>
                                 </div>
                                 <div class="form-group">
-                                    <label for="description">Description</label>
+                                    <label for="description">Notes</label>
                                     <textarea class="form-control" id="description" name="description" rows="4"></textarea>
                                 </div>
                                 <button type="submit" class="btn btn-primary">Enregistrer</button>
