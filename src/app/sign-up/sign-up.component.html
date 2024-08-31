@@ -1,29 +1,99 @@
-<div class="signup-form">
-  <form (ngSubmit)="onSubmit()">
-    <div>
-      <label for="nom">Nom</label>
-      <input type="text" id="nom" [(ngModel)]="user.nom" name="nom" required>
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-10 content">
+      <div class="card mt-3 center-form-container">
+        <div class="tab-content">
+          <div class="tab-pane fade show active" id="nouveau-produit">
+            <div class="card-body">
+              <h2 class="card-title card-title-center">Créez un Compte Ici</h2>
+              <form (ngSubmit)="onSubmit()">
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="nom">Nom</label>
+                    <input type="text" class="form-control" id="nom" [(ngModel)]="user.nom" name="nom" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="prenom">Prénom</label>
+                    <input type="text" class="form-control" id="prenom" [(ngModel)]="user.prenom" name="prenom" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-control" id="email" [(ngModel)]="user.email" name="email" required #email="ngModel" 
+                    pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$">
+                    <div *ngIf="email.invalid && (email.dirty || email.touched)" class="alert alert-danger">
+                      <div *ngIf="email.errors?.['required']">L'email est obligatoire.</div>
+                      <div *ngIf="email.errors?.['pattern']">
+                        Veuillez entrer un email valide.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="date_naissance">Date de naissance</label>
+                    <input type="date" class="form-control" id="date_naissance" [(ngModel)]="user.date_naissance" name="date_naissance" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-4">
+                    <label for="adresse">Adresse</label>
+                    <input type="text" class="form-control" id="adresse" [(ngModel)]="user.adresse" name="adresse" required>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="mot_de_passe">Mot de passe</label>
+                    <input type="password" class="form-control" id="mot_de_passe" 
+                           [(ngModel)]="user.mot_de_passe" 
+                           name="mot_de_passe" 
+                           required #mot_de_passe="ngModel"
+                           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}">
+                    <div *ngIf="mot_de_passe.invalid && (mot_de_passe.dirty || mot_de_passe.touched)" class="alert alert-danger">
+                      <div *ngIf="mot_de_passe.errors?.['required']">Le mot de passe est obligatoire.</div>
+                      <div *ngIf="mot_de_passe.errors?.['pattern']">
+                        Le mot de passe doit contenir au moins 8 caractères, une majuscule, une minuscule, un chiffre et un caractère spécial.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group col-md-6">
+                    <label for="confirmer_mot_de_passe">Confirmer Mot de passe</label>
+                    <input type="password" class="form-control" id="confirmer_mot_de_passe" 
+                           [(ngModel)]="user.confirmer_mot_de_passe" 
+                           name="confirmer_mot_de_passe" 
+                           required #confirmer_mot_de_passe="ngModel">
+                    <!-- <div *ngIf="passwordMismatchError" class="alert alert-danger">
+                      Les mots de passe ne correspondent pas.
+                    </div> -->
+                  </div>        
+                </div>
+
+                <button type="submit" class="btn btn-primary">Enregistrer</button>
+                <button type="reset" class="btn btn-secondary btn-reset">Réinitialiser</button>
+              </form>
+
+              <div *ngIf="errorMessage" class="alert alert-danger mt-3">
+                {{ errorMessage }}
+              </div>
+
+              <div *ngIf="successMessage" class="alert alert-success mt-3">
+                {{ successMessage }}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div>
-      <label for="prenom">Prénom</label>
-      <input type="text" id="prenom" [(ngModel)]="user.prenom" name="prenom" required>
-    </div>
-    <div>
-      <label for="email">Email</label>
-      <input type="email" id="email" [(ngModel)]="user.email" name="email" required>
-    </div>
-    <div>
-      <label for="date_naissance">Date de naissance</label>
-      <input type="date" id="date_naissance" [(ngModel)]="user.date_naissance" name="date_naissance" required>
-    </div>
-    <div>
-      <label for="adresse">Adresse</label>
-      <input type="text" id="adresse" [(ngModel)]="user.adresse" name="adresse" required>
-    </div>
-    <div>
-      <label for="mot_de_passe">Mot de passe</label>
-      <input type="password" id="mot_de_passe" [(ngModel)]="user.mot_de_passe" name="mot_de_passe" required>
-    </div>
-    <button type="submit">Créer le compte</button>
-  </form>
+  </div>
 </div>

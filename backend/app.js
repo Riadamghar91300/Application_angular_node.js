@@ -1,30 +1,23 @@
+// app.js
 const express = require('express');
 const bodyParser = require('body-parser');
-const pool = require('./db'); // Connexion PostgreSQL
+const cors = require('cors');
+const pool = require('./db'); // Connexion à PostgreSQL
+
 const app = express();
 const port = 5000;
-const cors = require('cors');
 
+// Middleware CORS pour permettre les requêtes cross-origin
 app.use(cors());
+
+// Middleware pour parser les données JSON des requêtes
 app.use(bodyParser.json());
 
+// Importer les routes
+const signupRoute = require('./routes/signup');
 
-app.post('/api/users', async (req, res) => {
-console.log("abouch");
-const { nom, prenom, email, date_naissance, adresse, mot_de_passe } = req.body;
-
-  try {
-    const result = await pool.query(
-      'INSERT INTO users (nom, prenom, email, date_naissance, adresse, mot_de_passe) VALUES ($1, $2, $3, $4, $5, $6) RETURNING *',
-      [nom, prenom, email, date_naissance, adresse, mot_de_passe]
-    );
-
-    res.status(201).json({ user: result.rows[0] });
-  } catch (error) {
-    console.error(error);
-    res.status(500).json({ error: 'Erreur lors de la création de l\'utilisateur' });
-  }
-});
+// Utiliser les routes avec un préfixe API
+app.use('/api/signup', signupRoute);
 
 // Démarrer le serveur
 app.listen(port, () => {

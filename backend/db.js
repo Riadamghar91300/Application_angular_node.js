@@ -1,11 +1,13 @@
+// db.js
 const { Pool } = require('pg');
 
+// Configuration de la connexion PostgreSQL
 const pool = new Pool({
-  user: 'postgres', // Votre nom d'utilisateur PostgreSQL
+  user: 'postgres', 
   host: 'localhost',
-  database: 'avehri', // Nom de votre base de données
-  password: 'Codghost123456#', // Votre mot de passe PostgreSQL
-  port: 5432, // Port par défaut de PostgreSQL
+  database: 'postgres', // Votre base de données PostgreSQL
+  password: 'Codghost123456#', 
+  port: 5432, 
 });
 
 pool.connect((err) => {
